@@ -92,6 +92,6 @@ ahu-materials-tools/
 
 ## 相关
 
-- 本仓是「安大+学习资料库」9 个内容分仓之一；总索引、统计与上游清单见主仓的 `catalog/` 与 `sources.json`。
+- 本仓是 [安大+学习资料库](https://github.com/yoki-Clark/ahuplus-library) 的 9 个内容分仓之一；总索引、统计与上游清单见主仓的 [catalog/](https://github.com/yoki-Clark/ahuplus-library/tree/main/catalog) 与 [sources.json](https://github.com/yoki-Clark/ahuplus-library/blob/main/sources.json)。
 - 「安大+」App 的资料库页面按课程浏览与搜索这些整理结果。
 
